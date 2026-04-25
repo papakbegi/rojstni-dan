@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    background: radial-gradient(circle, #f8b6c2, #fad0c4);
+}
+
+h1 {
+    margin: 20px;
+    color: white;
+    font-family: "Quicksand", sans-serif;
+}
+
+#startBtn {
+    padding: 25px 40px;
+    font-size: 1.2rem;
+    font-family: "Quicksand", sans-serif;
+    border: none;
+    border-radius: 15px;
+    background: #ff8fab;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 10px;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#startBtn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+#igra {
+    position: relative;
+    width: 100vw;
+    height: 60vh;
+    overflow: hidden;
+}
+
+#kosara {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-size: 70px; 
+}
+
+.srcek {
+    position: absolute;
+    top: 0;
+    font-size: 40px; 
+}
+
+#info {
+    color: white;
+    font-size: 1.2rem;
+    font-family: "Quicksand", sans-serif;
+}
+
+#konec {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: white;
+    font-family: "Quicksand", sans-serif;
+}
+
+.nazaj-gumb {
+    position: fixed;
+    bottom: 20px;
+    left: 20%;
+    transform: translateX(-50%);
+
+    padding: 25px 40px;
+
+    background: #ff8fab;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 15px;
+
+    font-size: 1.2rem;
+    font-family: "Quicksand", sans-serif;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nazaj-gumb:hover {
+    transform: translateX(-50%) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
